@@ -1,4 +1,4 @@
-package creational.Factory;
+package creational.factory;
 
 enum PaymentMethod {
     CREDIT_CARD, PAYPAL;

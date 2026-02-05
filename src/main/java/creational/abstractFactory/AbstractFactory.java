@@ -1,4 +1,4 @@
-package creational.AbstractFactory;
+package creational.abstractFactory;
 
 // Abstract Factory Pattern for creating UI components (like Buttons, TextField, etc.) with either a light or dark theme
 // Abstract Product: Button

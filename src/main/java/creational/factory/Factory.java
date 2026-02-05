@@ -1,4 +1,4 @@
-package creational.Factory;
+package creational.factory;
 
 // product class
 interface Document {
